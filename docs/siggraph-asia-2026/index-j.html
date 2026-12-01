@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Comparing Rodrigues Vectors and 6D Rotation Representations for Laplacian Motion Stitching — 日本語</title>
+  <meta name="description" content="Laplacianに基づくモーション合成において，回転表現が滑らかさに与える影響を調べます．同じ時間方向の最適化の下で，6D回転表現とRodriguesベクトルを比較します．">
+  <meta name="author" content="Ryosuke Higasayama, Hideki Todo, Jongseong Gwak">
+  <link rel="canonical" href="https://tu-graphics-lab.github.io/rodrigues-motion-stitching/siggraph-asia-2026/index-j.html">
+  <link rel="alternate" hreflang="en" href="https://tu-graphics-lab.github.io/rodrigues-motion-stitching/siggraph-asia-2026/">
+  <link rel="alternate" hreflang="ja" href="https://tu-graphics-lab.github.io/rodrigues-motion-stitching/siggraph-asia-2026/index-j.html">
+  <link rel="alternate" hreflang="x-default" href="https://tu-graphics-lab.github.io/rodrigues-motion-stitching/siggraph-asia-2026/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Comparing Rodrigues Vectors and 6D Rotation Representations for Laplacian Motion Stitching">
+  <meta property="og:description" content="Laplacianに基づくモーション合成において，回転表現が滑らかさに与える影響を調べます．同じ時間方向の最適化の下で，6D回転表現とRodriguesベクトルを比較します．">
+  <meta property="og:url" content="https://tu-graphics-lab.github.io/rodrigues-motion-stitching/siggraph-asia-2026/index-j.html">
+  <meta name="twitter:card" content="summary">
+  <link rel="stylesheet" href="../static/css/index.css">
+  <link rel="stylesheet" href="./tc.css?v=20261201-buttons">
+  <link rel="stylesheet" href="../static/css/research-switcher.css?v=20261201">
+</head>
+<body>
+  <header class="hero publication-hero">
+    <div class="language-switch" aria-label="Language">
+      <a class="button language-button " href="./index.html" lang="en">English</a>
+      <a class="button language-button is-active" href="./index-j.html" lang="ja">日本語</a>
+    </div>
+    <div class="hero-body"><div class="container is-max-desktop has-text-centered">
+      <h1 class="title is-1 publication-title">Comparing Rodrigues Vectors and <br>6D Rotation Representations for <br>Laplacian Motion Stitching</h1>
+      <p class="publication-venue">SIGGRAPH Asia 2026 Technical Communications</p>
+      <div class="publication-authors is-size-5 mt-3"><span class="author-block">Ryosuke Higasayama</span>, <span class="author-block">Hideki Todo</span>, <span class="author-block">Jongseong Gwak</span></div>
+      <p class="publication-affiliations">Takushoku University</p>
+      <div class="publication-links">
+        <span class="link-block"><a class="button publication-button" href="https://doi.org/10.1145/3829339.3847843"><span class="icon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7 0l3-3a5 5 0 0 0-7-7l-2 2"/><path d="M14 11a5 5 0 0 0-7 0l-3 3a5 5 0 0 0 7 7l2-2"/></svg></span><span class="button-label"><span class="button-main">DOI</span></span></a></span>
+        <span class="link-block"><a class="button publication-button" href="#supplemental"><span class="icon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="m10 8 6 4-6 4Z"/></svg></span><span class="button-label"><span class="button-main">Supplemental Video</span></span></a></span>
+        <span class="link-block"><a class="button publication-button" href="#nonlinear"><span class="icon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="M5 16c3 0 3-7 6-7s4 4 9-3"/><path d="M5 18c3 0 4-5 7-5s4 3 8-1"/></svg></span><span class="button-label"><span class="button-main">Additional experiment</span></span></a></span>
+        <span class="link-block"><a class="button publication-button" href="#bibtex"><span class="icon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor"><path d="M3 4h8v8c0 5-3 8-7 8v-4c2 0 3-1 3-4H3V4zm11 0h8v8c0 5-3 8-7 8v-4c2 0 3-1 3-4h-4V4z"/></svg></span><span class="button-label"><span class="button-main">BibTeX</span></span></a></span>
+      </div>
+    </div></div>
+  </header>
+  <nav class="research-switcher" aria-label="Research project pages">
+      <div class="research-switcher-inner">
+        <a href="../index-j.html">NICOGRAPH International 2026</a>
+        <a href="./index-j.html" aria-current="page">SIGGRAPH Asia 2026</a>
+      </div>
+    </nav>
+  <main class="container is-max-desktop tc-main">
+<section class="paper-teaser" aria-label="Teaser"><figure><img src="./assets/teaser.png" width="3795" height="2315" alt="Rodriguesベクトルの滑らかな回転速度の遷移と，6D回転への変換後の局所的な速度増加を比較したTeaser．"></figure></section>
+<section aria-labelledby="overview">
+      <h2 id="overview" class="title is-3 section-title">Abstract</h2>
+      <p class="lead">本研究では，Laplacianに基づくモーション合成において，回転表現が滑らかさに与える影響を調べます．同じ時間方向の最適化の下で，6D回転表現とRodriguesベクトルを比較します．6D回転表現では非線形なGram–Schmidt正規直交化が必要であり，最適化されたベクトルが線形従属に近づくと，時間変化が増幅され，回転軸の偏り，局所的な反転，または非一様な角速度が生じる場合があります．一方，Rodriguesベクトルは最適化された3次元ベクトルを直接回転へ変換し，評価したケースでより滑らかな遷移を実現しました．</p>
+      <p class="lead">単一関節の制御実験と4つの実モーション事例を，フレーム間回転角と6Dの直交成分ノルムを用いて分析します．6Dの結果では，腰と腕の関節に，より大きな回転角のピークと視覚的なアーティファクトが見られました．これらの結果は，ユークリッド空間での滑らかさが，非線形な回転への変換後には保たれない場合があることを示し，最適化に基づくモーション編集における回転表現の選択の重要性を明らかにしています．</p>
+    </section>
+<section aria-labelledby="method">
+      <h2 id="method" class="title is-3 section-title">Rotation Representations in Laplacian Motion Stitching</h2>
+      <figure><img src="./assets/optimization-setting.png" width="4280" height="1819" alt="入力動作を保持するデータ項と接続を滑らかにするLaplacian項を組み合わせたLaplacian Motion Stitchingで，Rodriguesベクトルと6D回転表現を比較する設定．"></figure>
+      <p>関節回転の滑らかな接続を対象に，入力動作を保持するデータ項と，接続を滑らかにするLaplacian項からなるエネルギーを最小化します．同じ目的関数の下でRodriguesベクトルと6D回転表現を比較し，回転表現の選択が最適化後の動作に与える影響を調べます．</p>
+    </section>
+<section aria-labelledby="supplemental"><h2 id="supplemental" class="title is-3 section-title">Supplemental Video</h2><video class="supplemental-video" controls playsinline preload="metadata" aria-label="論文の補足動画"><source src="./assets/supplemental-video.mp4" type="video/mp4"></video></section>
+<section aria-labelledby="nonlinear"><h2 id="nonlinear" class="title is-3 section-title">Additional Comparison with Nonlinear 6D</h2><p>追加実験として，同じ6Dの二次エネルギーを，正規直交性の制約を課した射影勾配降下法で最小化します．各更新候補を正規直交化し，その値に対してエネルギーを評価します．図は，この反復最適化と，制約のない線形求解を対比しています．</p><figure class="nonlinear-explanation"><div class="diagram-crop explanation-part"><img src="./assets/nonlinear-optimization.png" alt="同じ二次エネルギーに対し，線形6Dは一度の線形求解，非線形6Dは更新と正規直交化を繰り返す．"></div></figure><div class="presentation-comparison"><video id="video-sp1" controls playsinline loop preload="metadata" aria-label="SP1の動画比較：左が線形6D，右が非線形6D"><source src="./assets/sp1-linear-vs-nonlinear.mp4" type="video/mp4"></video><label class="speed-control">再生速度 <select data-video="video-sp1"><option value="0.25">0.25×</option><option value="0.5">0.5×</option><option value="1" selected>1×</option></select></label></div><figure class="nonlinear-trajectories"><div class="diagram-crop trajectory-part"><img loading="lazy" src="./assets/nonlinear-optimization.png" alt="SP1の回転角と左手の軌跡．線形6Dに局所的なピークが現れ，非線形6DはRodriguesに近い結果を示す．"></div><figcaption>最適化の過程で正規直交性を維持することで，6D回転表現のまま目的のエネルギーを最小化します．非線形6Dでは局所的な回転速度の急増が抑えられ，Rodriguesに近い接続が得られています．</figcaption></figure><h3 id="results" class="comparison-subtitle">Results for Real-Motion Stitching Cases</h3><div class="table-scroll" role="region" tabindex="0" aria-labelledby="results"><table class="research-table results-table"><thead><tr><th rowspan="2" scope="col">Case</th><th rowspan="2" scope="col">モーション</th><th rowspan="2" scope="col">線形6Dでの現象</th><th scope="col">直交成分ノルム</th><th colspan="3" scope="colgroup">最大フレーム間回転角［度/フレーム］</th></tr><tr><th scope="col">6D (linear)<br>min s<sub>t</sub></th><th scope="col" class="method-header rod">Rodrigues</th><th scope="col" class="method-header linear">6D (linear)</th><th scope="col" class="method-header nonlinear">6D (nonlinear)</th></tr></thead><tbody><tr><th scope="row">AX1</th><td class="motion-name">Samba Dancing → Salsa Dancing</td><td>反転を伴う回転軸の偏り</td><td>0.678</td><td class="method-value rod">23.1</td><td class="method-value linear">94.2</td><td class="method-value nonlinear">16.6</td></tr><tr><th scope="row">AX2</th><td class="motion-name">Taking Cover → Shooting</td><td>回転軸の偏り</td><td>0.832</td><td class="method-value rod">18.1</td><td class="method-value linear">64.6</td><td class="method-value nonlinear">13.6</td></tr><tr><th scope="row">SP1</th><td class="motion-name">Roundhouse Kick → Backflip</td><td>非一様な角速度</td><td>0.202</td><td class="method-value rod">27.0</td><td class="method-value linear">100.9</td><td class="method-value nonlinear">29.3</td></tr><tr><th scope="row">SP2</th><td class="motion-name">Uppercut → Head Hit</td><td>非一様な角速度</td><td>0.425</td><td class="method-value rod">21.0</td><td class="method-value linear">37.6</td><td class="method-value nonlinear">20.3</td></tr></tbody></table></div><p class="table-note">論文で紹介した4つの代表的な実モーション事例をまとめ，非線形6Dの結果を追加しています（λ=100）．AXは回転軸に問題が現れる事例，SPは局所的な回転速度の変化が問題となる事例です．直交成分ノルムは，線形6Dの回転への変換に伴う不安定性を捉える指標となります．これらの事例では，Rodriguesと非線形6Dには，線形6Dで見られるような急な回転角の変化が生じていません．</p><h3 id="computational-cost" class="comparison-subtitle">Computational Cost</h3><div class="table-scroll" role="region" tabindex="0" aria-labelledby="computational-cost"><table class="research-table cost-table"><caption>SP1 · 時間［ms，丸め値］</caption><thead><tr><th rowspan="2" scope="col">手法</th><th colspan="2" scope="colgroup">計算</th><th rowspan="2" scope="col">Blender integration</th><th rowspan="2" scope="col">Total</th></tr><tr><th scope="col">Solver only</th><th scope="col">Other computation</th></tr></thead><tbody><tr class="rod"><th scope="row" class="method-name">Rodrigues</th><td><span class="cost-highlight">0.18</span></td><td>27.3</td><td><span class="cost-highlight">355</span></td><td><strong>383</strong></td></tr><tr class="linear"><th scope="row" class="method-name">6D (linear)</th><td><span class="cost-highlight">0.26</span></td><td>30.3</td><td><span class="cost-highlight">319</span></td><td><strong>349</strong></td></tr><tr class="nonlinear"><th scope="row" class="method-name">6D (nonlinear)</th><td><span class="cost-highlight">3924</span></td><td>54.7</td><td>606</td><td><strong>4586</strong></td></tr></tbody></table></div><p class="table-note">非線形6Dでは反復最適化の計算が処理時間を支配し，線形2手法ではBlender連携が大部分を占めます．線形求解が高速で，準備処理も軽量であることから，インタラクティブな応用が期待できます．</p></section>
+<section aria-labelledby="bibtex">
+      <h2 id="bibtex" class="title is-3 section-title">Citation</h2>
+      <pre><code>@inproceedings{higasayama2026motion_stitching_rotations,
+  title     = {Comparing Rodrigues Vectors and {6D} Rotation Representations for Laplacian Motion Stitching},
+  author    = {Higasayama, Ryosuke and Todo, Hideki and Gwak, Jongseong},
+  booktitle = {SIGGRAPH Asia 2026 Technical Communications},
+  year      = {2026},
+  doi       = {10.1145/3829339.3847843}
+}</code></pre>
+    </section>
+<section aria-labelledby="related">
+      <h2 id="related" class="title is-3 section-title">Related Research and Implementation</h2>
+      <div class="related-grid">
+        <article class="related-card">
+          <h3><a href="../index-j.html">NICOGRAPH International 2026</a></h3>
+          <p>基礎となる研究では，Rodriguesベクトル空間のLaplacian最適化によるモーション合成を提案しています．論文と補足動画はプロジェクトページをご覧ください．</p>
+        </article>
+        <article class="related-card">
+          <h3><a href="../addon-j.html">Blender Add-on — NICOGRAPH 2026 Version</a></h3>
+          <p>公開済みのNICOGRAPH版を，Rodriguesベクトルの最適化によるLaplacianモーション合成の実装サンプルとしてお試しいただけます．アドオンページにダウンロードと導入手順を掲載しています（v0.1.0）．</p>
+        </article>
+      </div>
+    </section>
+</main>
+<script src="./tc.js?v=20261124-linear-first" defer></script>
+</body>
+</html>

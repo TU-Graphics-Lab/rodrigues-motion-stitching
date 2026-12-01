@@ -77,7 +77,8 @@
       href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
     />
     <link rel="stylesheet" href="./static/css/index.css" />
-  </head>
+    <link rel="stylesheet" href="./static/css/research-switcher.css?v=20261201">
+</head>
 
   <body>
     <section class="hero publication-hero">
@@ -107,6 +108,17 @@
           </div>
 
           <div class="publication-links mt-4">
+            <span class="link-block">
+              <a class="button publication-button"
+                 href="https://doi.ieeecomputersociety.org/10.23919/NICOIntCPS00076.2026.00012"
+                 target="_blank" rel="noopener noreferrer">
+                <span class="icon"><i class="fa-solid fa-link"></i></span>
+                <span class="button-label">
+                  <span class="button-main">DOI</span>
+                  <span class="button-note">(Proceedings)</span>
+                </span>
+              </a>
+            </span>
             <span class="link-block">
               <a
                 class="button publication-button"
@@ -143,7 +155,7 @@
                 </span>
                 <span class="button-label">
                   <span class="button-main">BibTeX</span>
-                  <span class="button-note">(arXiv)</span>
+                  <span class="button-note">(Proceedings)</span>
                 </span>
               </a>
             </span>
@@ -151,6 +163,13 @@
         </div>
       </div>
     </section>
+
+    <nav class="research-switcher" aria-label="Research project pages">
+      <div class="research-switcher-inner">
+        <a href="./index.html" aria-current="page">NICOGRAPH International 2026</a>
+        <a href="./siggraph-asia-2026/index.html">SIGGRAPH Asia 2026</a>
+      </div>
+    </nav>
 
     <section class="section teaser-section">
       <div class="container is-max-desktop has-text-centered">
@@ -253,30 +272,28 @@
           </div>
         </div>
 
+
         <h2 id="bibtex" class="title is-3 section-title mt-6">Citation</h2>
 
         <div class="content abstract-content">
-          <p>
-            The arXiv version is now available. The official DOI link and proceedings information
-            will be updated after they become available from NICOGRAPH International 2026.
-          </p>
+          <p>Please cite the proceedings version below. The <a href="https://doi.ieeecomputersociety.org/10.23919/NICOIntCPS00076.2026.00012">official DOI</a> and the <a href="https://arxiv.org/abs/2608.08986">arXiv version</a> are available.</p>
 
-          <pre><code>@misc{higasayama2026rodrigues_motion_stitching,
+          <pre><code>@inproceedings{higasayama2026rodrigues_motion_stitching,
   title     = {Smooth Motion Stitching via Laplacian Optimization in Rodrigues Vector Space},
   author    = {Higasayama, Ryosuke and Todo, Hideki and Gwak, Jongseong},
+  booktitle = {2026 Nicograph International (NICOInt)},
   year      = {2026},
-  eprint        = {2608.08986},
-  archivePrefix = {arXiv},
-  primaryClass  = {cs.GR},
-  note          = {arXiv preprint. Presented at NICOGRAPH International 2026}
+  doi       = {10.23919/NICOIntCPS00076.2026.00012}
 }</code></pre>
         </div>
 
-        <p class="under-construction is-size-7 mt-4 has-text-centered">
-          The arXiv version is now available. The official DOI link and proceedings information will
-          be updated after they become available from NICOGRAPH International 2026. Additional
-          materials will be added or updated as needed.
-        </p>
+<aside class="tc-related-card" style="margin: 2rem 0; padding: 1.5rem; border-left: 5px solid #11a7cf; background: #f0f7f9; border-radius: 6px;">
+<p style="font-size:.8rem; letter-spacing:.05em; color:#52666e;">FOLLOW-UP RESEARCH</p>
+<h2 class="title is-4" style="margin: .5rem 0;">SIGGRAPH Asia 2026 Technical Communications</h2>
+<p><strong>Comparing Rodrigues Vectors and 6D Rotation Representations for Laplacian Motion Stitching</strong></p>
+<p style="margin:.75rem 0;">Building on this work, we compare how Rodrigues and 6D rotation representations affect motion stitching.</p>
+<a href="./siggraph-asia-2026/index.html">Explore the TC project page →</a></aside>
+
       </div>
     </section>
   </body>

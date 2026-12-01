@@ -1,0 +1,39 @@
+/* Shared navigation between the two research project pages. */
+.research-switcher {
+  background: #fff;
+  border-bottom: 1px solid #dce5e8;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  font-size: .9375rem;
+  line-height: 1.5;
+}
+.research-switcher-inner {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  max-width: 960px;
+  margin-inline: auto;
+  padding-inline: 1rem;
+}
+.research-switcher a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 64px;
+  padding: .85rem 1rem;
+  border-bottom: 3px solid transparent;
+  color: #236a96;
+  text-align: center;
+  text-decoration: none;
+  overflow-wrap: anywhere;
+}
+.research-switcher a:hover { background: #f6fbff; }
+.research-switcher a[aria-current="page"] {
+  background: #f1f9fb;
+  border-bottom-color: #0fa4d3;
+  color: #0b2933;
+  font-weight: 700;
+}
+.research-switcher a:focus-visible { outline: 3px solid #168aba; outline-offset: -3px; }
+@media(max-width: 600px) {
+  .research-switcher-inner { padding-inline: .5rem; }
+  .research-switcher a { padding: .75rem .5rem; font-size: .875rem; }
+}

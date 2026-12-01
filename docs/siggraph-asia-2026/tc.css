@@ -1,0 +1,190 @@
+/* Shared NICOGRAPH styling with TC-specific layout and method colors. */
+* { box-sizing: border-box; }
+body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; line-height: 1.7; }
+a { color: #236a96; text-underline-offset: .18em; }
+a:focus-visible, .table-scroll:focus-visible { outline: 3px solid #168aba; outline-offset: 4px; }
+.container.is-max-desktop { max-width: 960px; margin-inline: auto; }
+.has-text-centered { text-align: center; }
+.hero-body { padding: 3rem 1.5rem; }
+.publication-links { display: flex; flex-wrap: wrap; justify-content: center; gap: .5rem; }
+.button { display: inline-flex; align-items: center; justify-content: center; border-radius: 6px; text-decoration: none; padding: .5rem 1rem; }
+.language-button { padding: .2rem .65rem; }
+.draft-banner { padding: .4rem 1rem; text-align: center; background: #f5eddb; color: #775a22; font-size: .8rem; letter-spacing: .025em; }
+.project-nav { display: flex; justify-content: center; gap: 1.5rem; flex-wrap: wrap; padding: 1rem; border-bottom: 1px solid #e5e7eb; font-size: .85rem; }
+.project-nav [aria-current] { font-weight: 700; color: #111827; }
+.tc-main { padding: 0 1.5rem; }
+.tc-main section { padding: 2.5rem 0; border-bottom: 1px solid #e5e7eb; scroll-margin-top: 1rem; }
+.tc-main p { margin: .8rem 0; }
+.tc-main h2 { font-size: 1.7rem; font-weight: 750; line-height: 1.3; }
+.eyebrow { font-size: .75rem; font-weight: 700; letter-spacing: .1em; color: #64748b; }
+.lead { font-size: 1.1rem; line-height: 1.9; }
+.editor-note { color: #6b7280; font-size: .8rem; }
+.method-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1.25rem; margin-top: 1.5rem; }
+.method-card { border: 1px solid #e0e5e8; border-top: 5px solid; border-radius: 8px; padding: 1.4rem; }
+.method-card h3 { font-size: 1.4rem; font-weight: 750; }
+.method-card.rodrigues { border-top-color: #12a4dc; }
+.method-card.sixd { border-top-color: #80aa00; }
+.rod-text { color: #08779f; font-weight: 650; }
+.sixd-text { color: #547600; font-weight: 650; }
+figure { margin: 1.6rem 0; }
+figure img { display: block; width: 100%; height: auto; }
+figcaption { margin: .7rem 0; font-size: .85rem; color: #5f6b7a; }
+.table-scroll { overflow-x: auto; margin: 1rem 0; }
+table { border-collapse: collapse; width: 100%; font-size: .85rem; }
+caption { text-align: left; margin: .5rem 0; color: #5f6b7a; }
+th, td { padding: .8rem .6rem; text-align: left; border-bottom: 1px solid #e5e7eb; vertical-align: top; }
+thead { background: #f6fbff; }
+td:nth-child(n+5) { font-variant-numeric: tabular-nums; white-space: nowrap; }
+.finding { background: #f6fbff; padding: 1rem; border-left: 3px solid #c9e2f4; }
+.tc-main .extension-panel { background: #f5f8f2; padding: 1.5rem; margin-top: 2rem; border: 1px solid #dfe7d9; border-radius: 8px; }
+pre { padding: 1.3rem; background: #f4f6f8; overflow-x: auto; font-size: .8rem; line-height: 1.65; border-radius: 6px; }
+footer { padding: 2rem 1rem; text-align: center; color: #64748b; font-size: .8rem; }
+@media (max-width: 768px) {
+  .method-grid { grid-template-columns: 1fr; }
+  .tc-main { padding-inline: 1rem; }
+  .tc-main section { padding-block: 1.75rem; }
+  .project-nav { gap: .6rem 1rem; }
+  .publication-links .button { width: auto; margin: 0; }
+  .tc-main h2 { font-size: 1.4rem; }
+  table { min-width: 700px; }
+}
+@media (max-width: 768px) {
+  .publication-title br { display: none; }
+  .publication-title { text-wrap: balance; }
+}
+/* TC slide theme: deep navy, cyan Rodrigues, green 6D. */
+body { color: #0b2933; }
+.publication-hero { background: #031923; border-top: 8px solid #12a7cf; }
+.publication-hero .title.publication-title { color: #fff; -webkit-text-fill-color: #fff; }
+.publication-hero .publication-venue { color: #6dd4ef; }
+.publication-hero .publication-authors { color: #f4f8fa; }
+.publication-hero .publication-affiliations { color: #bbcbd0; }
+.publication-hero .publication-button { background: #104456; border-color: #377082; }
+.publication-hero .publication-button:hover { background: #176078; }
+.tc-main h2 { color: #0b2933; -webkit-text-fill-color: #0b2933; }
+.tc-main .visual-overview { padding-top: 1.5rem; }
+.teaser-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
+.trajectory-card { margin: 0; padding: .8rem; background: #f0f8fb; border-top: 4px solid #11a7cf; }
+.trajectory-card.sixd { background: #f5f7f0; border-color: #729c20; }
+.trajectory-card.rodrigues h2 { color: #079ac4; -webkit-text-fill-color: #079ac4; }
+.trajectory-card.sixd h2 { color: #6a931d; -webkit-text-fill-color: #6a931d; }
+.trajectory-card h2 { font-size: 1.15rem; margin: 0 0 .6rem; }
+.pose-strip { display: grid; grid-template-columns: repeat(3,1fr); gap: .25rem; }
+.pose-strip img { width: 100%; height: auto; }
+.pose-strip span { display: block; text-align: center; font-size: .7rem; }
+.visual-caption { font-size: .85rem; color: #52666e; }
+.method-card.rodrigues { background: #f1f9fc; }
+.method-card.sixd { background: #f5f7f0; }
+.comparison-video { margin-top: 1.5rem; }
+.video-labels { display: grid; grid-template-columns: 1fr 1fr; background: #031923; font-weight: 700; }
+.video-labels span { padding: .7rem 1rem; color: #55cdec; }
+.video-labels span+span { color: #abd654; }
+.comparison-video video { display: block; width: 100%; aspect-ratio: 2/1; background: white; border: 1px solid #e0e5e8; }
+footer { background: #0b2933; color: #c5d5dc; }
+@media(max-width: 768px) {
+  .teaser-grid { grid-template-columns: 1fr; }
+  .video-labels { font-size: .8rem; }
+  .video-labels span { padding: .5rem; }
+}
+/* Common viewport for all six poses; keep the source images untouched. */
+.pose-crop { position: relative; overflow: hidden; aspect-ratio: 5/6; background: #fff; }
+.pose-crop img { position: absolute; width: 216%; max-width: none; height: auto; left: -110%; top: -50%; }
+
+/* Current presentation: three formulations, self-contained local preview. */
+.draft-banner { background: #eef4f7; color: #445969; font-size: .875rem; }
+.method-grid, .teaser-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.teaser-grid.three-methods { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.method-card { padding: 1.1rem; }
+.method-card h3 { font-size: 1.2rem; }
+.method-card.nonlinear, .trajectory-card.nonlinear { border-color: #e46d06; background: #fef3e9; }
+.trajectory-card.nonlinear h2 { color: #a64d00; -webkit-text-fill-color: #a64d00; }
+.nonlinear-text { color: #a64d00; font-weight: 650; }
+.video-labels { grid-template-columns: repeat(3, minmax(0, 1fr)); font-size: .95rem; text-align: center; }
+.video-labels span+span+span { color: #ffac63; }
+.comparison-video video { aspect-ratio: 3/1; }
+.speed-control { display: flex; align-items: center; justify-content: flex-end; gap: .5rem; font-size: .875rem; margin-top: .6rem; }
+.speed-control select { font: inherit; padding: .3rem .5rem; border: 1px solid #8197a1; border-radius: 4px; background: white; color: #0b2933; }
+summary { cursor: pointer; font-weight: 650; color: #205e7c; padding: .8rem 0; }
+details { margin-block: 1rem; }
+details h3 { font-size: 1.1rem; font-weight: 700; margin-top: 2rem; }
+.more-results { border-bottom: 1px solid #e5e7eb; padding-bottom: 1.5rem; }
+.editor-note, .eyebrow, .pose-strip span, figcaption, .visual-caption, table, .project-nav, footer { font-size: .875rem; }
+.language-button { font-size: .875rem; height: auto; }
+.tc-main h2.title { margin-top: 0; margin-bottom: 1rem; }
+.tc-main h3 { line-height: 1.4; }
+.compact-table table { min-width: 0; }
+@media(max-width: 768px) {
+ .method-grid, .teaser-grid { grid-template-columns: 1fr; }
+ .pose-crop { aspect-ratio: 1; }
+ .video-labels { font-size: .875rem; }
+ .video-labels span { padding: .5rem .2rem; }
+ .hero-body { padding-top: 3.5rem !important; }
+}
+
+/* Linear comparison first; frame 50 anchors both SP1 examples. */
+.nonlinear-method { grid-template-columns: 1fr; margin-bottom: 2rem; }
+.focus-frame { outline: 2px solid #47636f; outline-offset: -2px; background: #e6eef2; }
+.focus-frame span { font-weight: 750; }
+.comparison-video.two-methods .video-labels { grid-template-columns: repeat(2,minmax(0,1fr)); }
+.comparison-video.two-methods video { aspect-ratio: 2/1; }
+.frame-controls { display: flex; justify-content: flex-end; margin-top: .6rem; }
+.frame-controls button { font: inherit; font-size: .875rem; padding: .4rem .8rem; background: #eef4f7; color: #0b2933; border: 1px solid #8197a1; border-radius: 4px; cursor: pointer; }
+@media(max-width: 768px) { .teaser-grid.three-methods { grid-template-columns: 1fr; } }
+
+/* Compact paper page. */
+.tc-main .paper-teaser { padding-block: 2rem; border-bottom: 0; }
+.paper-teaser figure { margin: 0; background: #fff; }
+.paper-teaser img { display: block; width: 100%; height: auto; }
+.supplemental-video { display: block; width: 100%; aspect-ratio: 16 / 9; background: #031923; }
+.tc-main section { padding-block: 2rem; }
+.tc-main .lead { font-size: 1rem; line-height: 1.85; }
+.tc-main .more-results { border-bottom: 0; padding-bottom: 0; }
+.tc-main details details { margin-inline: .5rem; }
+@media(max-width: 768px) { .tc-main section { padding-block: 1.5rem; } }
+
+/* Presentation-led additional experiment; source diagram remains unmodified. */
+.diagram-crop { position: relative; overflow: hidden; background: #fff; }
+.diagram-crop img { position: absolute; display: block; width: 100%; max-width: none; height: auto; left: 0; }
+.explanation-part { aspect-ratio: 4331 / 880; }
+.explanation-part img { top: 0; }
+.trajectory-part { aspect-ratio: 4331 / 1177; }
+.trajectory-part img { top: -74.7664%; }
+.presentation-comparison video { display: block; width: 100%; aspect-ratio: 1920 / 904; background: #fff; }
+.comparison-subtitle { margin: 2.25rem 0 .8rem; font-size: 1.3rem; font-weight: 750; }
+.research-table { min-width: 820px; font-size: .875rem; font-variant-numeric: tabular-nums; }
+.research-table thead { background: #0e4357; color: #fff; }
+.research-table th, .research-table td { padding: .9rem .7rem; border-bottom: 1px solid #dce5e8; vertical-align: middle; }
+.research-table thead th { text-align: center; border-color: #577483; }
+.research-table tbody td { text-align: right; }
+.research-table tbody th, .research-table .motion-name { text-align: left; }
+.research-table tbody td:nth-child(3) { text-align: left; }
+.research-table .rod { --method-color: #087b9e; --method-bg: #f1f9fb; }
+.research-table .linear { --method-color: #577b19; --method-bg: #f2f3ee; }
+.research-table .nonlinear { --method-color: #b95700; --method-bg: #fef3e9; }
+.research-table .method-value { color: var(--method-color); background: var(--method-bg); font-weight: 700; }
+.research-table .method-header.rod { color: #75d8ef; }
+.research-table .method-header.linear { color: #c3e787; }
+.research-table .method-header.nonlinear { color: #ffb577; }
+.research-table .method-name { color: var(--method-color); background: var(--method-bg); border-left: 5px solid var(--method-color); white-space: nowrap; }
+.cost-table { min-width: 720px; }
+.cost-table tbody td, .cost-table tbody td:nth-child(3) { text-align: right; }
+.cost-table .cost-highlight { display: block; padding: .5rem .65rem; border: 1.5px solid var(--method-color); border-radius: 8px; color: var(--method-color); background: var(--method-bg); font-weight: 750; }
+.table-note { color: #52666e; font-size: .875rem; line-height: 1.7; }
+
+/* Related research and the released Rodrigues implementation. */
+.related-grid { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 1rem; }
+.related-card { padding: 1.2rem; border: 1px solid #cbdde5; border-top: 3px solid #0fa4d3; border-radius: 6px; }
+.related-card h3 { margin: 0 0 .75rem; font-size: 1.1rem; }
+@media(max-width: 768px) { .related-grid { grid-template-columns: 1fr; } }
+
+/* Match the publication-button structure on the NICOGRAPH page. */
+.publication-hero .publication-links .icon { display: inline-flex; align-items: center; width: 1.1rem; height: 1.1rem; flex: 0 0 1.1rem; }
+.publication-hero .publication-links .icon svg { display: block; width: 100%; height: 100%; }
+.publication-hero .publication-links .button-label { min-width: 0; flex-wrap: wrap; white-space: normal; }
+.publication-hero .publication-links .button-main, .publication-hero .publication-links .button-note { white-space: nowrap; }
+.publication-hero .publication-links .button-note { font-size: .8125rem; }
+@media(max-width: 768px) {
+ .publication-hero .publication-links { flex-direction: column; align-items: center; gap: 0; }
+ .publication-hero .publication-links .link-block { width: 100%; }
+ .publication-hero .publication-links .publication-button { width: 100%; max-width: 300px; height: auto; min-height: 2.5rem; margin: .18rem auto; font-size: .875rem; }
+}

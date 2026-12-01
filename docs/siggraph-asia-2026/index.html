@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Comparing Rodrigues Vectors and 6D Rotation Representations for Laplacian Motion Stitching</title>
+  <meta name="description" content="This paper examines how rotation representations affect smoothness in Laplacian-based motion stitching. We compare 6D rotations and Rodrigues vectors under the same temporal optimization.">
+  <meta name="author" content="Ryosuke Higasayama, Hideki Todo, Jongseong Gwak">
+  <link rel="canonical" href="https://tu-graphics-lab.github.io/rodrigues-motion-stitching/siggraph-asia-2026/">
+  <link rel="alternate" hreflang="en" href="https://tu-graphics-lab.github.io/rodrigues-motion-stitching/siggraph-asia-2026/">
+  <link rel="alternate" hreflang="ja" href="https://tu-graphics-lab.github.io/rodrigues-motion-stitching/siggraph-asia-2026/index-j.html">
+  <link rel="alternate" hreflang="x-default" href="https://tu-graphics-lab.github.io/rodrigues-motion-stitching/siggraph-asia-2026/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Comparing Rodrigues Vectors and 6D Rotation Representations for Laplacian Motion Stitching">
+  <meta property="og:description" content="This paper examines how rotation representations affect smoothness in Laplacian-based motion stitching. We compare 6D rotations and Rodrigues vectors under the same temporal optimization.">
+  <meta property="og:url" content="https://tu-graphics-lab.github.io/rodrigues-motion-stitching/siggraph-asia-2026/">
+  <meta name="twitter:card" content="summary">
+  <link rel="stylesheet" href="../static/css/index.css">
+  <link rel="stylesheet" href="./tc.css?v=20261201-buttons">
+  <link rel="stylesheet" href="../static/css/research-switcher.css?v=20261201">
+</head>
+<body>
+  <header class="hero publication-hero">
+    <div class="language-switch" aria-label="Language">
+      <a class="button language-button is-active" href="./index.html" lang="en">English</a>
+      <a class="button language-button " href="./index-j.html" lang="ja">日本語</a>
+    </div>
+    <div class="hero-body"><div class="container is-max-desktop has-text-centered">
+      <h1 class="title is-1 publication-title">Comparing Rodrigues Vectors and <br>6D Rotation Representations for <br>Laplacian Motion Stitching</h1>
+      <p class="publication-venue">SIGGRAPH Asia 2026 Technical Communications</p>
+      <div class="publication-authors is-size-5 mt-3"><span class="author-block">Ryosuke Higasayama</span>, <span class="author-block">Hideki Todo</span>, <span class="author-block">Jongseong Gwak</span></div>
+      <p class="publication-affiliations">Takushoku University</p>
+      <div class="publication-links">
+        <span class="link-block"><a class="button publication-button" href="https://doi.org/10.1145/3829339.3847843"><span class="icon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7 0l3-3a5 5 0 0 0-7-7l-2 2"/><path d="M14 11a5 5 0 0 0-7 0l-3 3a5 5 0 0 0 7 7l2-2"/></svg></span><span class="button-label"><span class="button-main">DOI</span></span></a></span>
+        <span class="link-block"><a class="button publication-button" href="#supplemental"><span class="icon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="m10 8 6 4-6 4Z"/></svg></span><span class="button-label"><span class="button-main">Supplemental Video</span></span></a></span>
+        <span class="link-block"><a class="button publication-button" href="#nonlinear"><span class="icon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="M5 16c3 0 3-7 6-7s4 4 9-3"/><path d="M5 18c3 0 4-5 7-5s4 3 8-1"/></svg></span><span class="button-label"><span class="button-main">Additional experiment</span></span></a></span>
+        <span class="link-block"><a class="button publication-button" href="#bibtex"><span class="icon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor"><path d="M3 4h8v8c0 5-3 8-7 8v-4c2 0 3-1 3-4H3V4zm11 0h8v8c0 5-3 8-7 8v-4c2 0 3-1 3-4h-4V4z"/></svg></span><span class="button-label"><span class="button-main">BibTeX</span></span></a></span>
+      </div>
+    </div></div>
+  </header>
+  <nav class="research-switcher" aria-label="Research project pages">
+      <div class="research-switcher-inner">
+        <a href="../index.html">NICOGRAPH International 2026</a>
+        <a href="./index.html" aria-current="page">SIGGRAPH Asia 2026</a>
+      </div>
+    </nav>
+  <main class="container is-max-desktop tc-main">
+<section class="paper-teaser" aria-label="Teaser"><figure><img src="./assets/teaser.png" width="3795" height="2315" alt="Rodrigues vectors give a smooth angular-speed transition; 6D rotation decoding shows a localized angular speed-up."></figure></section>
+<section aria-labelledby="overview">
+      <h2 id="overview" class="title is-3 section-title">Abstract</h2>
+      <p class="lead">This paper examines how rotation representations affect smoothness in Laplacian-based motion stitching. We compare 6D rotations and Rodrigues vectors under the same temporal optimization. Because 6D rotations require nonlinear Gram–Schmidt orthonormalization, near-linear dependence of the optimized vectors can amplify temporal variations, causing rotation-axis deviation, local reversal, or non-uniform angular speed. Rodrigues vectors instead map optimized three-dimensional vectors directly to rotations and yield smoother transitions in the evaluated cases.</p>
+      <p class="lead">Controlled single-joint experiments and four real-motion cases are analyzed using frame-to-frame rotation angles and the 6D orthogonal-component norm. The 6D results show larger rotational peaks and visible artifacts at hips and arm joints. These results demonstrate that Euclidean smoothness may not be preserved after nonlinear rotation decoding, highlighting the importance of representation choice in optimization-based motion editing.</p>
+    </section>
+<section aria-labelledby="method">
+      <h2 id="method" class="title is-3 section-title">Rotation Representations in Laplacian Motion Stitching</h2>
+      <figure><img src="./assets/optimization-setting.png" width="4280" height="1819" alt="Laplacian Motion Stitching combines a data term to preserve the input motion and a Laplacian term to smooth the transition, comparing Rodrigues vectors and 6D rotation representations."></figure>
+      <p>We study smooth transitions of joint rotations by minimizing an energy with a data term that preserves the input motion and a Laplacian term that smooths the transition. Under the same objective, we compare Rodrigues vectors and 6D rotations to examine how the choice of rotation representation affects the optimized motion.</p>
+    </section>
+<section aria-labelledby="supplemental"><h2 id="supplemental" class="title is-3 section-title">Supplemental Video</h2><video class="supplemental-video" controls playsinline preload="metadata" aria-label="Paper supplemental video"><source src="./assets/supplemental-video.mp4" type="video/mp4"></video></section>
+<section aria-labelledby="nonlinear"><h2 id="nonlinear" class="title is-3 section-title">Additional Comparison with Nonlinear 6D</h2><p>As an additional experiment, we minimize the same quadratic energy in 6D using projected gradient descent with orthonormality constraints. Each update is orthonormalized, and the energy is evaluated on the orthonormalized candidate. The diagram contrasts this iterative optimization with the unconstrained linear solve.</p><figure class="nonlinear-explanation"><div class="diagram-crop explanation-part"><img src="./assets/nonlinear-optimization.png" alt="Same quadratic energy; linear 6D uses a one-shot solve, while nonlinear 6D repeats updates and orthonormalization."></div></figure><div class="presentation-comparison"><video id="video-sp1" controls playsinline loop preload="metadata" aria-label="SP1 comparison: linear 6D on the left, nonlinear 6D on the right"><source src="./assets/sp1-linear-vs-nonlinear.mp4" type="video/mp4"></video><label class="speed-control">Playback speed <select data-video="video-sp1"><option value="0.25">0.25×</option><option value="0.5">0.5×</option><option value="1" selected>1×</option></select></label></div><figure class="nonlinear-trajectories"><div class="diagram-crop trajectory-part"><img loading="lazy" src="./assets/nonlinear-optimization.png" alt="SP1 angular increments and left-hand paths: linear 6D has a localized spike; nonlinear 6D is closer to Rodrigues."></div><figcaption>By maintaining orthonormality during optimization, nonlinear 6D minimizes the target energy within the 6D rotation representation. It reduces the localized angular-speed spike and gives a transition closer to Rodrigues.</figcaption></figure><h3 id="results" class="comparison-subtitle">Results for Real-Motion Stitching Cases</h3><div class="table-scroll" role="region" tabindex="0" aria-labelledby="results"><table class="research-table results-table"><thead><tr><th rowspan="2" scope="col">Case</th><th rowspan="2" scope="col">Motion sequence</th><th rowspan="2" scope="col">Artifact in linear 6D</th><th scope="col">Orthogonal norm</th><th colspan="3" scope="colgroup">Max. frame-to-frame rotation angle [deg/frame]</th></tr><tr><th scope="col">6D (linear)<br>min s<sub>t</sub></th><th scope="col" class="method-header rod">Rodrigues</th><th scope="col" class="method-header linear">6D (linear)</th><th scope="col" class="method-header nonlinear">6D (nonlinear)</th></tr></thead><tbody><tr><th scope="row">AX1</th><td class="motion-name">Samba Dancing → Salsa Dancing</td><td>Rotation-axis deviation with reversal</td><td>0.678</td><td class="method-value rod">23.1</td><td class="method-value linear">94.2</td><td class="method-value nonlinear">16.6</td></tr><tr><th scope="row">AX2</th><td class="motion-name">Taking Cover → Shooting</td><td>Rotation-axis deviation</td><td>0.832</td><td class="method-value rod">18.1</td><td class="method-value linear">64.6</td><td class="method-value nonlinear">13.6</td></tr><tr><th scope="row">SP1</th><td class="motion-name">Roundhouse Kick → Backflip</td><td>Non-uniform angular speed</td><td>0.202</td><td class="method-value rod">27.0</td><td class="method-value linear">100.9</td><td class="method-value nonlinear">29.3</td></tr><tr><th scope="row">SP2</th><td class="motion-name">Uppercut → Head Hit</td><td>Non-uniform angular speed</td><td>0.425</td><td class="method-value rod">21.0</td><td class="method-value linear">37.6</td><td class="method-value nonlinear">20.3</td></tr></tbody></table></div><p class="table-note">The table summarizes the four representative real-motion cases presented in the paper, with nonlinear 6D results added (λ=100). AX cases exhibit rotation-axis problems, while SP cases exhibit localized angular-speed changes. The orthogonal norm serves as an indicator of decoding-related instability in linear 6D. In these cases, Rodrigues and nonlinear 6D avoid the abrupt rotation-angle changes observed with linear 6D.</p><h3 id="computational-cost" class="comparison-subtitle">Computational Cost</h3><div class="table-scroll" role="region" tabindex="0" aria-labelledby="computational-cost"><table class="research-table cost-table"><caption>SP1 · Time [ms, rounded]</caption><thead><tr><th rowspan="2" scope="col">Method</th><th colspan="2" scope="colgroup">Computation</th><th rowspan="2" scope="col">Blender integration</th><th rowspan="2" scope="col">Total</th></tr><tr><th scope="col">Solver only</th><th scope="col">Other computation</th></tr></thead><tbody><tr class="rod"><th scope="row" class="method-name">Rodrigues</th><td><span class="cost-highlight">0.18</span></td><td>27.3</td><td><span class="cost-highlight">355</span></td><td><strong>383</strong></td></tr><tr class="linear"><th scope="row" class="method-name">6D (linear)</th><td><span class="cost-highlight">0.26</span></td><td>30.3</td><td><span class="cost-highlight">319</span></td><td><strong>349</strong></td></tr><tr class="nonlinear"><th scope="row" class="method-name">6D (nonlinear)</th><td><span class="cost-highlight">3924</span></td><td>54.7</td><td>606</td><td><strong>4586</strong></td></tr></tbody></table></div><p class="table-note">Nonlinear 6D is compute-bound, whereas the linear methods are dominated by Blender integration. Their fast linear solves and lightweight preparation make interactive applications promising.</p></section>
+<section aria-labelledby="bibtex">
+      <h2 id="bibtex" class="title is-3 section-title">Citation</h2>
+      <pre><code>@inproceedings{higasayama2026motion_stitching_rotations,
+  title     = {Comparing Rodrigues Vectors and {6D} Rotation Representations for Laplacian Motion Stitching},
+  author    = {Higasayama, Ryosuke and Todo, Hideki and Gwak, Jongseong},
+  booktitle = {SIGGRAPH Asia 2026 Technical Communications},
+  year      = {2026},
+  doi       = {10.1145/3829339.3847843}
+}</code></pre>
+    </section>
+<section aria-labelledby="related">
+      <h2 id="related" class="title is-3 section-title">Related Research and Implementation</h2>
+      <div class="related-grid">
+        <article class="related-card">
+          <h3><a href="../index.html">NICOGRAPH International 2026</a></h3>
+          <p>The foundational motion-stitching method uses Laplacian optimization in Rodrigues vector space. See the project page for the paper and supplemental video.</p>
+        </article>
+        <article class="related-card">
+          <h3><a href="../addon.html">Blender Add-on — NICOGRAPH 2026 Version</a></h3>
+          <p>Try the released NICOGRAPH implementation as a sample of Laplacian motion stitching with Rodrigues-vector optimization. The add-on page provides the download and installation guide (v0.1.0).</p>
+        </article>
+      </div>
+    </section>
+</main>
+<script src="./tc.js?v=20261124-linear-first" defer></script>
+</body>
+</html>

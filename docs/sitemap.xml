@@ -5,7 +5,7 @@
 
   <url>
     <loc>https://tu-graphics-lab.github.io/rodrigues-motion-stitching/</loc>
-    <lastmod>2026-06-15</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://tu-graphics-lab.github.io/rodrigues-motion-stitching/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://tu-graphics-lab.github.io/rodrigues-motion-stitching/index-j.html" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://tu-graphics-lab.github.io/rodrigues-motion-stitching/" />
@@ -13,7 +13,7 @@
 
   <url>
     <loc>https://tu-graphics-lab.github.io/rodrigues-motion-stitching/index-j.html</loc>
-    <lastmod>2026-06-15</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://tu-graphics-lab.github.io/rodrigues-motion-stitching/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://tu-graphics-lab.github.io/rodrigues-motion-stitching/index-j.html" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://tu-graphics-lab.github.io/rodrigues-motion-stitching/" />
@@ -33,6 +33,22 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tu-graphics-lab.github.io/rodrigues-motion-stitching/addon.html" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://tu-graphics-lab.github.io/rodrigues-motion-stitching/addon-j.html" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://tu-graphics-lab.github.io/rodrigues-motion-stitching/addon.html" />
+  </url>
+
+  <url>
+    <loc>https://tu-graphics-lab.github.io/rodrigues-motion-stitching/siggraph-asia-2026/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tu-graphics-lab.github.io/rodrigues-motion-stitching/siggraph-asia-2026/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://tu-graphics-lab.github.io/rodrigues-motion-stitching/siggraph-asia-2026/index-j.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tu-graphics-lab.github.io/rodrigues-motion-stitching/siggraph-asia-2026/" />
+  </url>
+
+  <url>
+    <loc>https://tu-graphics-lab.github.io/rodrigues-motion-stitching/siggraph-asia-2026/index-j.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tu-graphics-lab.github.io/rodrigues-motion-stitching/siggraph-asia-2026/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://tu-graphics-lab.github.io/rodrigues-motion-stitching/siggraph-asia-2026/index-j.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tu-graphics-lab.github.io/rodrigues-motion-stitching/siggraph-asia-2026/" />
   </url>
 
 </urlset>
